@@ -9,10 +9,6 @@ Contributing to open source voice AI infrastructure.
 - pipecat-ai/pipecat — voice AI pipeline framework (10k+ stars)
 - livekit/agents — realtime voice AI agents
 - pipecat-ai/pipecat-flows — conversation framework
-
-## Writing
-- Medium: https://medium.com/@kollaikalrupesh
-- Dev Community: https://dev.to/kollaikalrupesh
   
 ## Focus Areas
 Real-time voice AI · Turn detection · 
